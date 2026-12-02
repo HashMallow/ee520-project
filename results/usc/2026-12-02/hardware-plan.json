@@ -1,0 +1,59 @@
+{
+  "account": "USC",
+  "instance_sha256": "3101d9314c831997e6ac0283d9ca54b638f7b9ed6808980fa185197db2f607f3",
+  "backend": "ibm_fez",
+  "arrays": {
+    "4": [
+      5,
+      2,
+      7,
+      1
+    ],
+    "8": [
+      5,
+      2,
+      7,
+      1,
+      9,
+      3,
+      8,
+      6
+    ],
+    "16": [
+      46,
+      60,
+      61,
+      36,
+      53,
+      29,
+      57,
+      0,
+      52,
+      84,
+      91,
+      33,
+      30,
+      81,
+      28,
+      1
+    ]
+  },
+  "shots_per_circuit": 1000,
+  "seed_transpiler": 291,
+  "optimization_level": 3,
+  "job_tags": {
+    "4": "ee520-usc-abb32119a9aa0dcaa227-N4",
+    "8": "ee520-usc-abb32119a9aa0dcaa227-N8",
+    "16": "ee520-usc-abb32119a9aa0dcaa227-N16"
+  },
+  "qpy_sha256": {
+    "4": "8c03dbf1261637b58b1ca45e98b09963a8ff74cf8908145976c3a7ddd6c0a9c1",
+    "8": "0c0fbd8040a310a424ab583b1ffe5563485e6c6e6d18b5103a22240233e49944",
+    "16": "6a77862e431dbe18192b618b232923ba2e27449822e26389e61d8dfaa39ed525"
+  },
+  "prepared_with": {
+    "qiskit": "2.6.2",
+    "qiskit-ibm-runtime": "0.52.1",
+    "qiskit-aer": "0.18.4"
+  }
+}

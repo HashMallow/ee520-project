@@ -1,0 +1,13 @@
+N,source,trials,successes,success_fraction,mean_checks_first_hit,hardware_job_id
+4,Ideal Aer replays,100,100,1.0,1.93,
+4,Noisy Aer replays,100,100,1.0,2.33,
+4,USC Fez shot replays,100,100,1.0,1.73,dc85ne7m9nnc73d8fusg
+4,Uniform guesses,100,100,1.0,3.27,
+8,Ideal Aer replays,100,100,1.0,3.97,
+8,Noisy Aer replays,100,100,1.0,3.32,
+8,USC Fez shot replays,100,100,1.0,3.85,dc85necqtr3c73bdnm30
+8,Uniform guesses,100,100,1.0,8.05,
+16,Ideal Aer replays,100,100,1.0,5.97,
+16,Noisy Aer replays,100,100,1.0,7.23,
+16,USC Fez shot replays,100,100,1.0,5.92,dc85nevm9nnc73d8fuvg
+16,Uniform guesses,100,99,0.99,16.08080808080808,
